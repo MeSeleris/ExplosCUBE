@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\projects\\ExplosCUBE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|e:\\projects\\exploscube\\assets\\scripts\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|E:\\projects\\ExplosCUBE\\assets\\scripts\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|E:\\projects\\ExplosCUBE\\assets\\scripts\\inputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\inputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|E:\\projects\\ExplosCUBE\\assets\\scripts\\colorchanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\colorchanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|E:\\projects\\ExplosCUBE\\assets\\scripts\\handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|e:\\projects\\exploscube\\assets\\scripts\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|E:\\projects\\ExplosCUBE\\assets\\scripts\\raycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3294B0FA-E665-5BE3-DE7E-B2FABF0D6577}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\raycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Raycaster.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Raycaster.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Raycaster.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Raycaster.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Raycaster.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:19:16.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ColorChanger.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\ColorChanger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ColorChanger.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\ColorChanger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ColorChanger.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:19:09.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Handler.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Handler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Handler.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Handler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Handler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:18:13.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Explosion.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Explosion.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Explosion.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Explosion.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Explosion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:17:50.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Spawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Spawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAA1wCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:52:35.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Inputer.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Inputer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Inputer.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Inputer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Inputer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:19:18.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Cube.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Cube.cs",
+              "ToolTip": "E:\\projects\\ExplosCUBE\\Assets\\Scripts\\Cube.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Cube.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:21:56.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
