@@ -24,6 +24,10 @@ public class Handler : MonoBehaviour
             _spawner.Spawn(cube);
             _explosion.Explode(_spawner.CopyList());
         }
+        else
+        {
+            _explosion.ExplodeVoidCube(cube);
+        }
 
         Destroy(cube.gameObject);
     }

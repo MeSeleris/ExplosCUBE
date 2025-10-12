@@ -395,6 +395,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d246b77c24d713148ba849341ec9e017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _inputer: {fileID: 330585550}
 --- !u!114 &330585550
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -436,6 +437,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _explosionRadius: 10000
   _explosionForce: 10000
+  _explosionRadiusVoidCube: 0
+  _explosionForceVoidCube: 0
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0

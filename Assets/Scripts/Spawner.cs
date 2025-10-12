@@ -5,11 +5,10 @@ public class Spawner : MonoBehaviour
 {
     [SerializeField] private Cube _prefabToSpawn;
     [SerializeField] private Transform _transform;
-    private List<Rigidbody> cubes = new List<Rigidbody>();
+    private List<Rigidbody> _cubes = new List<Rigidbody>();
 
     private int _spawnMin = 2;
     private int _spawnMax = 6;
-    private int _spawnPosY = 5;
 
     private void Start()
     {
@@ -34,13 +33,13 @@ public class Spawner : MonoBehaviour
 
             spawnedCube.enabled = true;
 
-            cubes.Add(spawnedCube.Rigidbody);
+            _cubes.Add(spawnedCube.Rigidbody);
         }
     }
 
     public List<Rigidbody> CopyList()
     {
-        return cubes;
+        return _cubes;
     }
 
     private Vector3 DivideScale(Cube cube)

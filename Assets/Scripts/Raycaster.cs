@@ -1,26 +1,36 @@
-using UnityEngine;
 using System;
+using UnityEngine;
 
 public class Raycaster : MonoBehaviour
 {
+    [SerializeField] private Inputer _inputer;
+
     private Ray _ray;
     private RaycastHit _hit;
 
     public event Action<Cube> Ray;
 
-    private void Update()
+    private void OnEnable()
     {
-        if (Input.GetMouseButtonDown(0))
-        {
-            _ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        _inputer.Click += RayHit;
+    }
 
-            if (Physics.Raycast(_ray, out _hit))
+    private void OnDisable()
+    {
+        _inputer.Click -= RayHit;
+    }
+
+    private void RayHit()
+    {
+        _ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+
+        if (Physics.Raycast(_ray, out _hit))
+        {
+            if (_hit.collider.TryGetComponent(out Cube cube))
             {
-                if (_hit.collider.TryGetComponent(out Cube cube))
-                {
-                    Ray?.Invoke(cube);
-                }
+                Ray?.Invoke(cube);
             }
+
         }
     }
 }
