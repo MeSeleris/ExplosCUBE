@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class Handler : MonoBehaviour
@@ -6,29 +7,30 @@ public class Handler : MonoBehaviour
     [SerializeField] private Explosion _explosion;
     [SerializeField] private Spawner _spawner;
 
+    public event Action<Cube> Destroing;
+
     private void OnEnable()
     {
-        _raycaster.Ray += Control;
+        _raycaster.RayHiting += Control;
     }
     private void OnDisable()
     {
-        _raycaster.Ray -= Control;
+        _raycaster.RayHiting -= Control;
     }
 
     private void Control(Cube cube)
     {
-        int examinationNum = Random.Range(0 , cube.ChanceMax);
+        int examinationNum = UnityEngine.Random.Range(0 , cube.ChanceMax);
 
         if(examinationNum < cube.CurrentChance)
-        {
-            _spawner.Spawn(cube);
-            _explosion.Explode(_spawner.CopyList());
+        {            
+            _explosion.Explode(_spawner.Spawn(cube));
         }
         else
         {
             _explosion.ExplodeVoidCube(cube);
         }
 
-        Destroy(cube.gameObject);
+        Destroing?.Invoke(cube);
     }
 }

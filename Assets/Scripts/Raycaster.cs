@@ -3,21 +3,21 @@ using UnityEngine;
 
 public class Raycaster : MonoBehaviour
 {
-    [SerializeField] private Inputer _inputer;
+    [SerializeField] private InputReader _inputer;
 
     private Ray _ray;
     private RaycastHit _hit;
 
-    public event Action<Cube> Ray;
+    public event Action<Cube> RayHiting;
 
     private void OnEnable()
     {
-        _inputer.Click += RayHit;
+        _inputer.Clicked += RayHit;
     }
 
     private void OnDisable()
     {
-        _inputer.Click -= RayHit;
+        _inputer.Clicked -= RayHit;
     }
 
     private void RayHit()
@@ -28,7 +28,7 @@ public class Raycaster : MonoBehaviour
         {
             if (_hit.collider.TryGetComponent(out Cube cube))
             {
-                Ray?.Invoke(cube);
+                RayHiting?.Invoke(cube);
             }
 
         }

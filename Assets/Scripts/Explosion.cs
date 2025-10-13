@@ -26,10 +26,7 @@ public class Explosion : MonoBehaviour
 
         foreach (Collider hit in colliders)
         {
-
-            Rigidbody rigidbody = hit.GetComponent<Rigidbody>();
-
-            if (rigidbody != null)
+            if (hit.TryGetComponent(out Rigidbody rigidbody))
             {
                 rigidbody.AddExplosionForce(_explosionForceVoidCube / currentScale, transform.position, _explosionRadiusVoidCube / currentScale);
             }
